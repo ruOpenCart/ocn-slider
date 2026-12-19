@@ -4,7 +4,7 @@
 
 Слайдер работает со штатной темой OpenCart (Bootstrap 5) и с темой AI Simple. Разметка модуля использует собственные классы `ocn-slider*` и не зависит от классов темы. AI Simple только оформляет эти классы. Баннер OpenCart на карусели Bootstrap остаётся слайдером по умолчанию, пока этот модуль сами не поставите на макет.
 
-[План развития и проверок](PLAN.md). Номер версии и совместимость — по [правилам OCN](../VERSIONING.md).
+[План развития и проверок](PLAN.md). Номер версии и совместимость — по [правилам OCN](https://github.com/ruOpenCart/opencart/blob/4.x.x.x-ru/ocn/VERSIONING.md).
 
 ## Требования
 
@@ -68,7 +68,7 @@
 
 Каталог пакета: `ocn_slider.ocmod`. Будущий репозиторий: `ruOpenCart/ocn-slider`.
 
-Общий код OCN (версия и совместимость, обновление, история и резервные копии, панель предпросмотра, меню «OCN») встроен копией из [ocn-kit](../kit/README.md): файлы `*/kit/*` и `system/library/kit/kit.json`. Не правьте их в пакете. Измените ocn-kit и встройте заново:
+Общий код OCN (версия и совместимость, обновление, история и резервные копии, панель предпросмотра, меню «OCN») встроен копией из [ocn-kit](https://github.com/ruOpenCart/ocn-kit): файлы `*/kit/*` и `system/library/kit/kit.json`. Не правьте их в пакете. Измените ocn-kit и встройте заново:
 
 ```text
 php ocn/kit/embed.php ocn/slider/ocn_slider.ocmod --live upload/extension/ocn_slider
