@@ -109,6 +109,7 @@ class Slider extends \Opencart\System\Engine\Controller {
 		$this->document->addStyle('../extension/ocn_slider/admin/view/stylesheet/slider.css?v=' . filemtime($kit . 'stylesheet/slider.css'));
 		$this->document->addStyle('../extension/ocn_slider/admin/view/stylesheet/kit/settings-history.css?v=' . filemtime($kit . 'stylesheet/kit/settings-history.css'));
 
+		$data['ocn_notice'] = (require DIR_EXTENSION . 'ocn_slider/system/library/kit/notice.php')((string)$this->config->get('config_language_admin'));
 		$data['header'] = $this->load->controller('common/header');
 		$data['column_left'] = $this->load->controller('common/column_left');
 		$data['footer'] = $this->load->controller('common/footer');
