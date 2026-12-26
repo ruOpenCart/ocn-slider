@@ -10,7 +10,7 @@
 >
 > Changes can hide banners or replace destination links. Test the action on a test store first. Proceed on a live store only if you understand the consequences. Make an independent backup of the files and database before any destructive action.
 
-[Версия 1.0.0](CHANGELOG.md) · OpenCart 4.1.0.4 · PHP от 8.1 · `ocn_slider.ocmod.zip`
+[Версия 1.0.1](CHANGELOG.md) · OpenCart 4.1.0.4 · PHP от 8.1 · `ocn_slider.ocmod.zip`
 
 Слайдер витрины: у каждого слайда основная и мобильная картинки, заголовок, подзаголовок, текст и две кнопки. Пять вариантов оформления, восемь эффектов смены, автопрокрутка, стрелки, индикаторы, свайпы и управление с клавиатуры. Витрина без jQuery и сторонних библиотек.
 
